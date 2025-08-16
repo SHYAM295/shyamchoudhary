@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Shyam Choudhary</title>
+  <style>
+    /* Basic reset */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body{
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      background: #fafafa;
+      color: #222;
+      line-height: 1.5;
+    }
+
+    /* Header with rainbow animated text */
+    header{
+      padding: 40px 20px;
+      text-align: center;
+      background: linear-gradient(135deg, #ffffffcc, #f3f3f3cc);
+      border-bottom: 6px solid rgba(0,0,0,0.06);
+    }
+
+    .site-title{
+      font-size: 2.25rem;
+      font-weight: 800;
+      letter-spacing: 1px;
+      /* Animated rainbow text using background-clip */
+      background: linear-gradient(90deg,
+        #ff3b3b, #ff8c3b, #ffd23b, #7fff3b, #3bffcf, #3b8cff, #9b3bff, #ff3bd1);
+      background-size: 200% 100%;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      animation: rainbow 6s linear infinite;
+      display: inline-block;
+      padding: 6px 12px;
+      border-radius: 12px;
+    }
+
+    @keyframes rainbow {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .subtitle {
+      margin-top: 8px;
+      font-size: 0.95rem;
+      color: #444;
+      opacity: 0.9;
+    }
+
+    /* Multicolor nav */
+    nav{
+      display:flex;
+      justify-content:center;
+      gap:12px;
+      padding: 12px;
+      margin-top: 18px;
+      flex-wrap:wrap;
+    }
+    nav a{
+      text-decoration:none;
+      padding:10px 14px;
+      border-radius:10px;
+      font-weight:600;
+      color:#fff;
+      background: linear-gradient(90deg,#ff6b6b,#f7b267);
+      transition: transform .18s ease, box-shadow .18s ease;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+    }
+    nav a[data-color="1"]{ background: linear-gradient(90deg,#ff6b6b,#ffb86b); }
+    nav a[data-color="2"]{ background: linear-gradient(90deg,#ffb86b,#ffd36b); }
+    nav a[data-color="3"]{ background: linear-gradient(90deg,#ffd36b,#8ef78e); color:#111; }
+    nav a[data-color="4"]{ background: linear-gradient(90deg,#6ef7f0,#6ec8ff); color:#111; }
+    nav a[data-color="5"]{ background: linear-gradient(90deg,#9b7cff,#ff7bd6); }
+
+    nav a:hover{ transform: translateY(-3px); box-shadow: 0 10px 20px rgba(0,0,0,0.12); }
+
+    main{ max-width:1000px; margin:28px auto; padding:0 16px; }
+
+    .card{
+      background: white;
+      border-radius:14px;
+      padding:20px;
+      margin:14px 0;
+      box-shadow: 0 8px 24px rgba(20,20,30,0.03);
+    }
+
+    h2 { margin-bottom:8px; color:#222; }
+    p { color:#444; }
+
+    /* Multicolor small accent bar for each card */
+    .accent{
+      height:6px;
+      border-radius:8px;
+      margin-bottom:12px;
+      background: linear-gradient(90deg, #ff3b3b,#ff8c3b,#ffd23b,#7fff3b,#3bffcf,#3b8cff,#9b3bff);
+      background-size: 200% 100%;
+      animation: rainbow 6s linear infinite;
+    }
+
+    /* Footer */
+    footer{
+      text-align:center;
+      padding:20px;
+      color:#666;
+      margin-top:28px;
